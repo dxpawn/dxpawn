@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="156" viewBox="0 0 860 156" role="img" aria-labelledby="title desc">
+  <title id="title">Interferon on Monkeytype</title>
+  <desc id="desc">171 WPM on 26 Jun 2024.</desc>
+  <rect x="1" y="1" width="858" height="154" rx="12" fill="#1a1b26" stroke="#292e42"/>
+  <path d="M1 34h858" stroke="#292e42"/>
+  <g font-family="Consolas, monospace">
+    <text x="24" y="23" fill="#7aa2f7" font-size="13">dxpawn ~ ❯</text>
+    <text x="430" y="23" text-anchor="middle" fill="#a9b1d6" font-size="12">~/typing — Monkeytype</text>
+    <text x="28" y="102" fill="#e0af68" font-size="50" font-weight="bold">171<tspan dx="8" font-size="20">WPM</tspan></text>
+    <text x="30" y="129" fill="#a9b1d6" font-size="15">26 Jun 2024</text>
+    <text x="830" y="90" text-anchor="end" fill="#c0caf5" font-size="22">Interferon</text>
+    <text x="830" y="119" text-anchor="end" fill="#7aa2f7" font-size="15">View my Monkeytype profile ↗</text>
+  </g>
+</svg>

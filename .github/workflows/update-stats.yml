@@ -1,0 +1,74 @@
+name: Update ASCII GitHub Stats
+
+on:
+  schedule:
+    # Run daily at 00:00 UTC (07:00 GMT+7)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch live GitHub stats via GraphQL
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          gh api graphql -f query='
+          query {
+            user(login: "dxpawn") {
+              name
+              login
+              followers { totalCount }
+              repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+                totalCount
+                nodes {
+                  name
+                  stargazerCount
+                  forkCount
+                  languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+                    edges {
+                      size
+                      node { name color }
+                    }
+                  }
+                }
+              }
+              contributionsCollection {
+                totalCommitContributions
+                totalPullRequestContributions
+                totalIssueContributions
+                restrictedContributionsCount
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays {
+                      contributionCount
+                      date
+                    }
+                  }
+                }
+              }
+            }
+          }' > scripts/github_stats.json
+
+      - name: Regenerate ASCII Stats SVG
+        run: python3 scripts/generate_stats.py --theme tokyonight --input scripts/github_stats.json
+
+      - name: Commit & push updated stats if changed
+        run: |
+          if git diff --quiet assets/stats-ascii.svg scripts/github_stats.json; then
+            echo "No stats changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-ascii.svg scripts/github_stats.json
+          git commit -m "chore(stats): update live ASCII GitHub stats"
+          git push

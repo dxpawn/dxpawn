@@ -1,4 +1,6 @@
-<h1 align="center">Hi 👋, I'm Nguyen Dan Vu</h1>
+<div align="center">
+  <img src="./assets/hero-jellyfish.svg" alt="dxpawn — fastfetch 3D jellyfish" width="100%" />
+</div>
 
 <p align="center">
 Someone goes wherever they wish,<br>
@@ -14,27 +16,56 @@ only because they don’t want to say<br>
 it’s loneliness.
 </p>
 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=dxpawn&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views for dxpawn"></p>
 
+<br/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dxpawn&label=Profile%20views&color=0e75b6&style=flat" alt="dxpawn" /> </p>
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="dxpawn — tech stack" width="100%" />
+</div>
 
-- 🔭 I’m currently working on: **graduating ASAP and making a significant career pivot.**
+<br/>
 
-- 🌱 I’m currently learning: **a LOT of things unrelated to my major**. Including, but not limited to:
-  + HSK... whatever fits my tiny brain
-  + 9.0 IELTS (currently 8.5, I want 9.0 by year-end, but I guess I can't grad early and have sth like that at the same time)
-  + Drawing!!! I wanna draw like [Paroro](https://x.com/Parorou), very cute artstyle
-  + TESOL 120hr (or CELTA if I have the moolah to burn)
-  + Economics (u can never have "too much" money)
+<div align="center">
+  <img src="./assets/stats-ascii.svg" alt="dxpawn — GitHub live ASCII stats" width="100%" />
+</div>
 
-- ⚡ Fun fact: **I should have gone to NEU**
+<br/>
 
+<div align="center">
+  <a href="https://musescore.com/user/101866876/scores/39401513">
+    <img src="./assets/featured-score.svg" width="100%" alt="Người Tình Không Đến — arr. Vu Nguyen Dan. I'd be very happy if you take your time listening to it. View the score on MuseScore." />
+  </a>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dxpawn&show_icons=true&locale=en&layout=compact" alt="dxpawn" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dxpawn&show_icons=true&locale=en" alt="dxpawn" /></p>
+<div align="center">
+  <a href="https://monkeytype.com/profile/Interferon">
+    <img src="./assets/typing.svg" width="100%" alt="Interferon reached 171 WPM on 26 Jun 2024. View my Monkeytype profile." />
+  </a>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dxpawn&" alt="dxpawn" /></p>
+### `❯ cat ./featured.toml`
 
-<img width="426" height="286" alt="image" src="https://github.com/user-attachments/assets/6722c2a4-be44-4d10-bfde-af642a3771fb" />
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**`HumJob`**](https://github.com/dxpawn/HumJob) | An experiment in transcribing humming into musical notes. | `Python` |
+| [**`yammdd/GraphRAG-Chatbot`**](https://github.com/yammdd/GraphRAG-Chatbot) | A document chatbot backed by a Neo4j knowledge graph. | `Python` |
+| [**`CheckVAR_THPTQG`**](https://github.com/dxpawn/CheckVAR_THPTQG) | A statistical exploration of anomalies in Vietnam’s national high school exam. | `Python` |
+| [**`yammdd/crypto-bigdata-project`**](https://github.com/yammdd/crypto-bigdata-project) | Real-time and batch cryptocurrency analytics with short-term predictions. | `Python` |
+| [**`LunarLander-v3`**](https://github.com/dxpawn/LunarLander-v3) | A 60-hour reinforcement learning project for a VNU-UET AI course. | `Jupyter Notebook` |
+| [**`DangShark/AI_system_development`**](https://github.com/DangShark/AI_system_development) | Face recognition and comparison to support missing-person searches. | `Python` |
 
+### `❯ cat ./contact.json`
+
+<div align="center">
+  <a href="https://github.com/dxpawn"><img src="https://img.shields.io/badge/GitHub-dxpawn-7aa2f7?style=for-the-badge&amp;logo=github&amp;labelColor=1a1b26" alt="dxpawn on GitHub" /></a>
+  <a href="https://musescore.com/user/101866876"><img src="https://img.shields.io/badge/MuseScore-my_scores-bb9af7?style=for-the-badge&amp;labelColor=1a1b26" alt="Browse my MuseScore catalog" /></a>
+</div>
+
+<br/>
+
+<p align="center">
+  <sub><code>dxpawn ~ &gt; echo "thanks for stopping by" &amp;&amp; exit 0</code></sub>
+</p>
