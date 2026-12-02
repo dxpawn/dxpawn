@@ -1265,7 +1265,7 @@ def wrap_terminal_svg(
         ("user", "Handle", C["lavender"], "Vu Nguyen Dan (@dxpawn)"),
         ("focus", "Goal", C["yellow"], "Graduate early"),
         ("branch", "Next", C["teal"], "Make a career pivot"),
-        ("langs", "IELTS", C["blue"], "8.5 → 9.0"),
+        ("langs", "IELTS", C["blue"], "Road to 9.0"),
         ("editor", "Learning", C["peach"], "Drawing"),
         ("status", "Fun fact", C["pink"], "I should have gone to NEU."),
     ]

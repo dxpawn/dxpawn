@@ -34,7 +34,7 @@ def render_svg(font_path: Path) -> str:
     c = THEMES["tokyonight"]
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="192" viewBox="0 0 860 192" role="img" aria-labelledby="score-title score-desc">
   <title id="score-title">{TITLE}</title>
-  <desc id="score-desc">arr. Vu Nguyen Dan. I'd be very happy if you take your time listening to it. View the score on MuseScore.</desc>
+  <desc id="score-desc">arr. Vu Nguyen Dan. Tình yêu là mộng thành bọt bèo vào mây khói. Tàu đêm vẫn âm u mang người tình vào thiên thu! View the score on MuseScore.</desc>
   <rect x="1" y="1" width="858" height="190" rx="12" fill="{c['base']}" stroke="{c['surface0']}"/>
   <path d="M1 34h858" stroke="{c['surface0']}"/>
   <g font-family="Consolas, monospace">
@@ -47,8 +47,9 @@ def render_svg(font_path: Path) -> str:
     </g>
     <path fill="{c['text']}" aria-hidden="true" d="{title_outline(font_path)}"/>
     <text x="154" y="106" fill="{c['mauve']}" font-size="15">arr. Vu Nguyen Dan</text>
-    <text x="154" y="139" fill="{c['subtext1']}" font-size="14">I'd be very happy if you take your time listening to it.</text>
-    <text x="154" y="167" fill="{c['blue']}" font-size="14">View the score on MuseScore ↗</text>
+    <text x="154" y="130" fill="{c['subtext1']}" font-size="14">Tình yêu là mộng thành bọt bèo vào mây khói.</text>
+    <text x="154" y="149" fill="{c['subtext1']}" font-size="14">Tàu đêm vẫn âm u mang người tình vào thiên thu!</text>
+    <text x="154" y="176" fill="{c['blue']}" font-size="14">View the score on MuseScore ↗</text>
   </g>
 </svg>
 """

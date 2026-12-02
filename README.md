@@ -26,7 +26,7 @@
 
 <div align="center">
   <a href="https://musescore.com/user/101866876/scores/39401513">
-    <img src="./assets/featured-score.svg" width="100%" alt="Người Tình Không Đến — arr. Vu Nguyen Dan. I'd be very happy if you take your time listening to it. View the score on MuseScore." />
+    <img src="./assets/featured-score.svg" width="100%" alt="Người Tình Không Đến — arr. Vu Nguyen Dan. Tình yêu là mộng thành bọt bèo vào mây khói. Tàu đêm vẫn âm u mang người tình vào thiên thu! View the score on MuseScore." />
   </a>
 </div>
 
