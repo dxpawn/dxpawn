@@ -3,20 +3,12 @@
 </div>
 
 <p align="center">
-Someone goes wherever they wish,<br>
-yet discovers that vast as the world is,<br>
-there’s nowhere to belong.
+  <img src="./assets/harbor.svg" width="100%" alt="Someone goes wherever they wish,&#10;yet discovers that vast as the world is,&#10;there’s nowhere to belong.&#10;&#10;Someone drifts through a sea of faces,&#10;yet finds no harbor to anchor in.&#10;They call it freedom,&#10;only because they don’t want to say&#10;it’s loneliness." />
 </p>
 
 <p align="center">
-Someone drifts through a sea of faces,<br>
-yet finds no harbor to anchor in.<br>
-They call it freedom,<br>
-only because they don’t want to say<br>
-it’s loneliness.
+  <img src="./assets/views-label.svg" alt="Profile views" /><img src="https://komarev.com/ghpvc/?username=dxpawn&amp;label=%20&amp;color=292e42&amp;style=flat" alt="Live view count for dxpawn" />
 </p>
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=dxpawn&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views for dxpawn"></p>
 
 <br/>
 

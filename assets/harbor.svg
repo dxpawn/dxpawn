@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" role="img" aria-labelledby="title poem">
+  <title id="title">~/harbor.txt</title>
+  <desc id="poem">Someone goes wherever they wish,
+yet discovers that vast as the world is,
+there’s nowhere to belong.
+
+Someone drifts through a sea of faces,
+yet finds no harbor to anchor in.
+They call it freedom,
+only because they don’t want to say
+it’s loneliness.</desc>
+  <rect x="1" y="1" width="638" height="348" rx="10" fill="#1a1b26" stroke="#292e42"/>
+  <path d="M1 30h638" stroke="#292e42"/>
+  <text x="320" y="20" text-anchor="middle" font-family="Consolas,monospace" font-size="12" fill="#aba8c9">~/harbor.txt</text>
+  <g text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#d7d8e5">
+    <text x="320" y="78">Someone goes wherever they wish,</text>
+    <text x="320" y="108">yet discovers that vast as the world is,</text>
+    <text x="320" y="138">there’s nowhere to belong.</text>
+    <text x="320" y="193">Someone drifts through a sea of faces,</text>
+    <text x="320" y="223">yet finds no harbor to anchor in.</text>
+    <text x="320" y="253">They call it freedom,</text>
+    <text x="320" y="283">only because they don’t want to say</text>
+    <text x="320" y="313">it’s loneliness.</text>
+  </g>
+</svg>

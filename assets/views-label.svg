@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="20" role="img" aria-label="Profile views">
+  <rect width="101" height="20" rx="3" fill="#1a1b26"/>
+  <text x="50.5" y="14" text-anchor="middle" fill="#bab2d4" font-family="Consolas,monospace" font-size="12">Profile views</text>
+</svg>
