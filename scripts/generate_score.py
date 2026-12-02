@@ -56,7 +56,7 @@ def render_svg(font_path: Path) -> str:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--font", type=Path, default=Path("C:/Windows/Fonts/times.ttf"),
+    parser.add_argument("--font", type=Path, default=Path("C:/Windows/Fonts/pala.ttf"),
                         help="Serif font containing all precomposed Vietnamese title characters")
     output = Path(__file__).resolve().parents[1] / "assets" / "featured-score.svg"
     output.write_text(render_svg(parser.parse_args().font), encoding="utf-8")
