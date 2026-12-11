@@ -81,7 +81,7 @@
     <line x1="318" y1="88" x2="318" y2="204" stroke="#292e42" stroke-width="1" stroke-dasharray="2 3"/>
     <text x="40" y="99.0" class="tui" xml:space="preserve"><tspan fill="#e0af68" font-weight="700">[*] </tspan><tspan fill="#a9b1d6">Stars Earned   </tspan><tspan fill="#e5ebff" font-weight="700">      8</tspan></text>
     <text x="40" y="119.0" class="tui" xml:space="preserve"><tspan fill="#9ece6a" font-weight="700">[+] </tspan><tspan fill="#a9b1d6">Yearly Contribs</tspan><tspan fill="#e5ebff" font-weight="700">    366</tspan></text>
-    <text x="40" y="139.0" class="tui" xml:space="preserve"><tspan fill="#2ac3de" font-weight="700">[~] </tspan><tspan fill="#a9b1d6">Followers      </tspan><tspan fill="#e5ebff" font-weight="700">     16</tspan></text>
+    <text x="40" y="139.0" class="tui" xml:space="preserve"><tspan fill="#2ac3de" font-weight="700">[~] </tspan><tspan fill="#a9b1d6">Followers      </tspan><tspan fill="#e5ebff" font-weight="700">     17</tspan></text>
     <text x="40" y="159.0" class="tui" xml:space="preserve"><tspan fill="#bb9af7" font-weight="700">[>] </tspan><tspan fill="#a9b1d6">Forks          </tspan><tspan fill="#e5ebff" font-weight="700">      1</tspan></text>
     <text x="40" y="179.0" class="tui" xml:space="preserve"><tspan fill="#7aa2f7" font-weight="700">[#] </tspan><tspan fill="#a9b1d6">Repositories   </tspan><tspan fill="#e5ebff" font-weight="700">     15</tspan></text>
     <text x="40" y="199.0" class="tui" xml:space="preserve"><tspan fill="#ff9e64" font-weight="700">[^] </tspan><tspan fill="#a9b1d6">Best Streak    </tspan><tspan fill="#e5ebff" font-weight="700">     8d</tspan></text>
