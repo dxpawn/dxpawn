@@ -25,8 +25,8 @@
 <br/>
 
 <div align="center">
-  <a href="https://musescore.com/user/101866876/scores/39401513">
-    <img src="./assets/featured-score.svg" width="100%" alt="Người Tình Không Đến — arr. Vu Nguyen Dan. Tình yêu là mộng thành bọt bèo vào mây khói. Tàu đêm vẫn âm u mang người tình vào thiên thu! View the score on MuseScore." />
+  <a href="https://www.youtube.com/watch?v=CxNPD3OvTo0">
+    <img src="./assets/featured-score.svg" width="100%" alt="Chu♡Chu♡Chu — arr. Vu Nguyen Dan.&#10;好きという気持ちで溺れそう&#10;もう抑えきれないよ&#10;Candy Heartのような甘い物&#10;どうかあなたの元へ&#10;Watch on YouTube." />
   </a>
 </div>
 
